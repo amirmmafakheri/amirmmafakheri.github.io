@@ -1,4 +1,4 @@
-baseURL = 'https://amirmmafakheri.github.io/emtwo.info/'
+baseURL = 'https://amirmmafakheri.github.io/'
 languageCode = 'en-us'
 title = 'eMtwo'
 theme = 'hugo-PaperMod'
