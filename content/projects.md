@@ -6,6 +6,7 @@ hideMeta = true
 showToc = false
 +++
 
+<!-- markdownlint-disable MD033 -->
 <div class="project-grid" aria-label="Open source projects">
   <button class="project-card" type="button" data-title="OpenNotion" data-description="A Persian workspace for editing pages, managing tasks, planning projects, and organizing flexible databases." data-features="Write and organize pages with a block-based editor|Manage tasks and track project progress|Create flexible databases with table, list, board, calendar, and gallery views|Plan dates with a Solar Hijri calendar|Import and export database records as CSV|Back up and restore your workspace as JSON" data-technologies="TypeScript|React|Node.js" data-image="/images/projects/opennotion.png" data-github="https://github.com/amirmmafakheri/opennotion">
     <span class="project-cover"><img src="/images/projects/opennotion.png" alt="" loading="lazy"></span>
@@ -127,3 +128,4 @@ showToc = false
     </div>
   </div>
 </dialog>
+<!-- markdownlint-enable MD033 -->
