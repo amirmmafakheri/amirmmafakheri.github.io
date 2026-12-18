@@ -7,6 +7,15 @@ showToc = false
 +++
 
 <div class="project-grid" aria-label="Open source projects">
+  <button class="project-card" type="button" data-title="OpenNotion" data-description="A Persian workspace for editing pages, managing tasks, planning projects, and organizing flexible databases." data-features="Write and organize pages with a block-based editor|Manage tasks and track project progress|Create flexible databases with table, list, board, calendar, and gallery views|Plan dates with a Solar Hijri calendar|Import and export database records as CSV|Back up and restore your workspace as JSON" data-technologies="TypeScript|React|Node.js" data-image="/images/projects/opennotion.png" data-github="https://github.com/amirmmafakheri/opennotion">
+    <span class="project-cover"><img src="/images/projects/opennotion.png" alt="" loading="lazy"></span>
+    <span class="project-body">
+      <span class="project-title">OpenNotion</span>
+      <span class="project-summary">A Persian workspace for notes, task management, project planning, and flexible databases.</span>
+      <span class="project-tags"><span>TypeScript</span><span>React</span><span>Productivity</span></span>
+    </span>
+  </button>
+
   <button class="project-card" type="button" data-title="Holy Quran" data-description="Read the Holy Quran in Arabic alongside 13 Persian translations. Find Surahs by name, meaning, or number, and adjust Arabic and translation text sizes independently." data-features="The Holy Quran with 13 Persian translations, fully accessible offline|Search for Surahs by name, meaning, or number|Independently adjust the font size of Arabic text and translations|Light mode, dark mode, or automatic mode based on your device settings|Thematic guide with easy access to related Quranic verses|Quranic Wonders and Notes, with references to relevant verses|Simple, clean, easy-to-read, and ad-free experience" data-technologies="Android|Quran|Offline" data-image="/images/projects/quran.png" data-action-type="bazaar" data-action-url="https://cafebazaar.ir/app/ir.quran.dashboard" data-action-label="دریافت از کافه‌بازار" data-action-note="لینک دانلود به‌زودی" data-action-logo="/images/projects/bazaar-logo.png">
     <span class="project-cover"><img src="/images/projects/quran.png" alt="" loading="lazy"></span>
     <span class="project-body">
